@@ -1,0 +1,16 @@
+# Backend (Spring Boot)
+target/
+.gradle/
+build/
+.settings/
+.classpath
+.project
+
+# Frontend
+node_modules/
+dist/
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/

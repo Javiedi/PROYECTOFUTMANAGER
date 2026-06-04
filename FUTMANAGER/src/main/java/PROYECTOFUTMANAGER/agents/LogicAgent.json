@@ -1,0 +1,15 @@
+{
+    "agent_name": "FutStatCalculator",
+    "version": "1.0.0",
+    "description": "Lógica para el cálculo de media global",
+    "rules": {
+        "formula": "media = (ritmo + tiro + pase + regate + defensa + fisico) / 6",
+        "rounding": "round",
+        "min_value": 10,
+        "max_value": 99
+    },
+    "constraints": {
+        "must_be_integer": true,
+        "input_source": "DTO"
+    }
+}
